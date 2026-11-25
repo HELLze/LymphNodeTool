@@ -1,0 +1,6 @@
+LymphNodeTool.spec
+build/
+dist/
+openslide-win64-20221217/*
+DL_models/*
+!DL_models/.gitkeep
